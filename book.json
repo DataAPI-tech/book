@@ -1,0 +1,49 @@
+{
+  "title": "DataAPI 数据知识库",
+  "description": "DataAPI 数据领域知识库 - 涵盖公司研究、行业洞察、技术实践",
+  "author": "DataAPI Team",
+  "language": "zh-hans",
+  "root": ".",
+  "structure": {
+    "readme": "README.md",
+    "summary": "SUMMARY.md"
+  },
+  "plugins": [
+    "theme-default",
+    " splitter",
+    "-highlight", 
+    "github-buttons",
+    "copy-code-button",
+    "tbfed-pagefooter",
+    "-sharing",
+    "edit-link"
+  ],
+  "pluginsConfig": {
+    "github-buttons": {
+      "buttons": [
+        {
+          "user": "DataAPI-tech",
+          "repo": "book",
+          "type": "star",
+          "size": "small"
+        },
+        {
+          "user": "DataAPI-tech",
+          "repo": "book",
+          "type": "watch",
+          "count": true,
+          "size": "small"
+        }
+      ]
+    },
+    "tbfed-pagefooter": {
+      "copyright": "DataAPI Team",
+      "modify_label": "最后修改于: ",
+      "modify_format": "YYYY-MM-DD HH:mm:ss"
+    },
+    "edit-link": {
+      "base": "https://github.com/DataAPI-tech/book/edit/master",
+      "label": "编辑此页面"
+    }
+  }
+}
